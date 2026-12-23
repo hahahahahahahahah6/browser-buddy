@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Chrome MV3](https://img.shields.io/badge/Chrome-Manifest%20V3-blue.svg)](extension/manifest.json)
 [![No dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](pyproject.toml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hahahahahahahahah6-browser-buddy-cf034fa3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hahahahahahahahah6-browser-buddy-cf034fa3)
+
 
 **Let your coding agent read pages through YOUR real, logged-in browser.**
 
